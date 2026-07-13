@@ -293,7 +293,7 @@ $ ./fun_fact.sh
 <a href="https://github.com/Shashank6717"><img src="https://img.shields.io/badge/GitHub-0D0221?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
 <a href="mailto:shashankdornala2@gmail.com"><img src="https://img.shields.io/badge/Email-0D0221?style=for-the-badge&logo=gmail&logoColor=00F0FF" /></a>
 <!-- Add your Instagram handle below if you'd like it here -->
-<a href="https://instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-0D0221?style=for-the-badge&logo=instagram&logoColor=FF2E9F" /></a>
+<a href="https://instagram.com/its_shashank._.31"><img src="https://img.shields.io/badge/Instagram-0D0221?style=for-the-badge&logo=instagram&logoColor=FF2E9F" /></a>
 
 </div>
 
